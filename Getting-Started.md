@@ -1,0 +1,27 @@
+### Modern framework
+
+Teanity is currently in a ***beta*** state, however it is stable to use in production apps. In order to ensure the latest libraries and mechanics to be used it will probably never leave this state as there will always be breaking changes in new versions.
+
+However you will *never be forced to update* unless we find mission critical bug that needs to be fixed. [Standard software stuff huh x)]
+
+### Dependency
+
+This framework works as a simple aar dependency. You don't even need to set it to transitive or other shenanigans, *it just works*.
+
+Latest version: [![](https://jitpack.io/v/skoumalcz/teanity.svg)](https://jitpack.io/#skoumalcz/teanity)
+
+In **groovy** [build.gradle] you'll set it up like this:
+```groovy
+dependencies {
+  implementation 'com.github.skoumalcz:teanity:latest.version'
+}
+```
+
+In **kotlin-dsl** [build.gradle.kts] like that:
+```kotlin
+dependencies {
+  implementation("com.github.skoumalcz:teanity:latest.version")
+}
+```
+
+`Don't forget to replace latest.version with current version mentioned above and you're all set up.`
