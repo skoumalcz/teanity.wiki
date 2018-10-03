@@ -8,13 +8,13 @@ This WIKI will cover basic ways to get started with Teanity.
 
 First project
 
-* Getting Started
-* Basics
+* [Getting Started](https://github.com/skoumalcz/teanity/wiki/Getting-Started)
+* [Basics](https://github.com/skoumalcz/teanity/wiki/Basics)
 * Structure
 * Best practices
 
 Migration from other framework
 
-* Getting Started
+* [Getting Started](https://github.com/skoumalcz/teanity/wiki/Getting-Started)
 * Mandatory refactors
 * Structure
