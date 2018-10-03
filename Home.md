@@ -6,14 +6,14 @@ There's **one little thing** we do. Since our business goal is to make apps for 
 
 This WIKI will cover basic ways to get started with Teanity.
 
-First project
+### First project
 
 * [Getting Started](https://github.com/skoumalcz/teanity/wiki/Getting-Started)
 * [Basics](https://github.com/skoumalcz/teanity/wiki/Basics)
 * Structure
 * Best practices
 
-Migration from other framework
+### Migration from other framework
 
 * [Getting Started](https://github.com/skoumalcz/teanity/wiki/Getting-Started)
 * Mandatory refactors
