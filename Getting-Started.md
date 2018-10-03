@@ -32,6 +32,14 @@ Latest version: [![](https://jitpack.io/v/skoumalcz/teanity.svg)](https://jitpac
 
 In **groovy** [build.gradle] you'll set it up like this:
 ```groovy
+//project-level build.gradle
+allprojects {
+    repositories {
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+//module-level build.gradle
 dependencies {
   implementation 'com.github.skoumalcz:teanity:latest.version'
 }
@@ -39,6 +47,14 @@ dependencies {
 
 In **kotlin-dsl** [build.gradle.kts] like that:
 ```kotlin
+//project-level build.gradle.kts
+allprojects {
+    repositories {
+        maven(url = "https://jitpack.io")
+    }
+}
+
+//module-level build.gradle.kts
 dependencies {
   implementation("com.github.skoumalcz:teanity:latest.version")
 }
