@@ -1,6 +1,6 @@
 ### Arch pattern
 
-Teanity currently runs on MVVM arch pattern. Reason for this is fairly simple: Google. We've internally worked with MVP pattern but it really felt like all the code from Context based views was there and the activities had no utility rendering them boilerplate over time. 
+Teanity currently runs on MVVM arch pattern. Reason for this is fairly simple: Google. We've internally worked with MVP pattern but it really felt like all the code from Context based views was in the presenter and the activities had no utility rendering them boilerplate over time. 
 With MVVM it's fairly different - I mean Android ViewModels - your Context-sensitive functions can stay in Context-based views and your data-sensitive logic is left in ViewModel. You also have no way of contacting activity/fragment like we had with MVP so you'll eventually think of one or more smart boilerplate reducing solutions.
 
 ### Libraries
