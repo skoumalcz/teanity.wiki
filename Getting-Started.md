@@ -4,6 +4,23 @@ Teanity is currently in a ***beta*** state, however it is stable to use in produ
 
 However you will *never be forced to update* unless we find mission critical bug that needs to be fixed. [Standard software stuff huh x)]
 
+### CLI
+
+1) Download one of these:
+
+* [MAC](https://gist.githubusercontent.com/diareuse/d4ff8283b8cbc07b498a56af47d75ca7/raw/467c56c4de88dc2261f9d059a0105dfe99d8329a/quickstart.sh)
+
+* [Linux]()
+    * PR are welcomed
+    
+* [Windows]()
+    * PR are welcomed
+
+2) Add them to your PATH
+3) `cd` to folder of you choosing
+4) run `quickstart`
+5) And it will walk you through the basic setup
+
 ### Dependency
 
 This framework works as a simple aar dependency. You don't even need to set it to transitive or other shenanigans, *it just works*.
