@@ -8,7 +8,7 @@ However you will *never be forced to update* unless we find mission critical bug
 
 1. Download one of these: 
 
-  i. [MAC](https://gist.githubusercontent.com/diareuse/d4ff8283b8cbc07b498a56af47d75ca7/raw/467c56c4de88dc2261f9d059a0105dfe99d8329a/quickstart.sh)
+  i. [MAC](https://gist.githubusercontent.com/diareuse/d4ff8283b8cbc07b498a56af47d75ca7/raw/cc4a659efc9da82fea8d5745fb26a62dc62550bd/quickstart.sh)
 
   ii. [Linux]()
     * PR are welcomed
