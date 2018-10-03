@@ -6,20 +6,23 @@ However you will *never be forced to update* unless we find mission critical bug
 
 ### CLI
 
-1) Download one of these:
+1. Download one of these: 
 
-* [MAC](https://gist.githubusercontent.com/diareuse/d4ff8283b8cbc07b498a56af47d75ca7/raw/467c56c4de88dc2261f9d059a0105dfe99d8329a/quickstart.sh)
+  i. [MAC](https://gist.githubusercontent.com/diareuse/d4ff8283b8cbc07b498a56af47d75ca7/raw/467c56c4de88dc2261f9d059a0105dfe99d8329a/quickstart.sh)
 
-* [Linux]()
+  ii. [Linux]()
     * PR are welcomed
     
-* [Windows]()
+  iii. [Windows]()
     * PR are welcomed
 
-2) Add them to your PATH
-3) `cd` to folder of you choosing
-4) run `quickstart`
-5) And it will walk you through the basic setup
+2. Add them to your PATH
+
+3. `cd` to folder of you choosing
+
+4. run `quickstart`
+
+5. And it will walk you through the basic setup
 
 ### Dependency
 
